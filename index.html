@@ -328,11 +328,12 @@
     const correoDestino = "contacto" + "@" + "ixprogr.com";
     document.getElementById("cotizacion-form").action = proto + dominioForm + "/" + correoDestino;
 
-    function irWhatsApp(mensaje) {
-      const hostWa = "api.whatsapp" + ".com";
-      const rutaWa = "/send?phone=5216561687428&text=" + encodeURIComponent(mensaje);
-      window.open(proto + hostWa + rutaWa, "_blank");
-    }
+      function irWhatsApp(mensaje) {
+    const telefono = "526561687428";
+    const textoFinal = encodeURIComponent(mensaje);
+    window.open("https://wa.me" + telefono + "?text=" + textoFinal, "_blank");
+  }
+</script>
 
     function copiarCorreo() {
       navigator.clipboard.writeText(correoDestino);
