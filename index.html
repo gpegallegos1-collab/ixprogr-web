@@ -322,18 +322,18 @@
     💬 Cotizar por WhatsApp
   </button>
 
-   <script>
-    const proto = "https:" + "//";
+<script>
+    const barra = String.fromCharCode(47);
+    const proto = "https:" + barra + barra;
     const dominioForm = "formsubmit" + ".co";
     const correoDestino = "contacto" + "@" + "ixprogr.com";
-    document.getElementById("cotizacion-form").action = proto + dominioForm + "/" + correoDestino;
+    document.getElementById("cotizacion-form").action = proto + dominioForm + barra + correoDestino;
 
     function irWhatsApp(mensaje) {
-    const telefono = "526561687428";
-    const textoFinal = encodeURIComponent(mensaje);
-    window.open("https://wa.me" + telefono + "?text=" + textoFinal, "_blank");
-  }
-</script>
+      const telefono = "526561687428";
+      const textoFinal = encodeURIComponent(mensaje);
+      window.open(proto + "wa.me" + barra + telefono + "?text=" + textoFinal, "_blank");
+    }
 
     function copiarCorreo() {
       navigator.clipboard.writeText(correoDestino);
@@ -342,6 +342,10 @@
       setTimeout(() => { btn.innerText = "Copiar correo"; }, 2000);
     }
   </script>
+
+</body>
+</html>
+
 
 </body>
 </html>
