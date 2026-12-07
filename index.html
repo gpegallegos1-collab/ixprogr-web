@@ -328,7 +328,7 @@
     const correoDestino = "contacto" + "@" + "ixprogr.com";
     document.getElementById("cotizacion-form").action = proto + dominioForm + "/" + correoDestino;
 
-      function irWhatsApp(mensaje) {
+    function irWhatsApp(mensaje) {
     const telefono = "526561687428";
     const textoFinal = encodeURIComponent(mensaje);
     window.open("https://wa.me" + telefono + "?text=" + textoFinal, "_blank");
