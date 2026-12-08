@@ -624,7 +624,7 @@
         <h1>Todo lo que tu empresa necesita, <span>en un solo aliado.</span></h1>
 
         <p>
-          Suministro general para empresas e industrias. Localizamos y cotizamos productos, materiales, herramientas y equipos de acuerdo con tus especificaciones y necesidades. Complementamos nuestra oferta con asesoría EHS, gestión de trámites y capacitación empresarial e industrial.
+          Suministro general para empresas e industrias. Localizamos y cotizamos productos, materiales, herramientas y equipos de distintas categorías, de acuerdo con tus especificaciones y necesidades. Además, ofrecemos asesoría EHS, gestión de trámites y capacitación empresarial e industrial, brindándote soluciones integrales desde un solo contacto.
         </p>
 
         <div class="btn-group">
@@ -878,8 +878,8 @@
             Compártenos los datos de tu solicitud y nos pondremos en contacto contigo.
           </p>
 
-          <div id="success-message" class="success-message">
-            ¡Gracias! Tu solicitud fue enviada correctamente.
+          <div id="success-message" class="success-message" role="status" aria-live="polite">
+            ¡Gracias! Tu solicitud fue enviada correctamente. Nos pondremos en contacto contigo.
           </div>
 
           <form id="cotizacion-form" method="POST">
@@ -887,6 +887,7 @@
             <input type="hidden" name="_subject" value="Nueva solicitud de cotización - IndustriXPro GR">
             <input type="hidden" name="_captcha" value="false">
             <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_next" value="https://ixprogr.com/?enviado=1#contacto">
 
             <div class="form-group">
               <label for="empresa">Nombre / Empresa *</label>
@@ -1028,8 +1029,6 @@
     document.getElementById("success-message").style.display = "block";
   }
 </script>
-
-
 
 </body>
 </html>
